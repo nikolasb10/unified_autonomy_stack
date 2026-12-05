@@ -14,4 +14,4 @@ repositories:
   src/mimosa:
     type: git
     url: git@github.com:nikolasb10/mimosa.git
-    version: reaqrovio-covariance
+    version: main
